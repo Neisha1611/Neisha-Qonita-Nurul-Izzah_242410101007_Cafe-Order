@@ -5,7 +5,7 @@ Project website cafe sederhana berbasis Laravel dan AJAX untuk melakukan pemesan
 - Login Admin
 - Dashboard Admin
 - Tambah Menu
-- Halaman Customer
+- Halaman Pemesanan
 - Add to Cart menggunakan AJAX
 - Checkout menggunakan AJAX
 
